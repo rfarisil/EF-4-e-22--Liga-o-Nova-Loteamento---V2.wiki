@@ -59,41 +59,6 @@
 
 *Necessário informar dados de tarifa e demanda para complemento do json*
 
-## 1.10 Anexar Arquivos 
-
-*Nesse momento será apresentado a tela para confirmação do pedido que irá realizar posts nos endpoints: (/api/criarProjeto/validarprojeto)*
-
-![image](https://user-images.githubusercontent.com/124386955/226710361-92c8f193-2449-4b5f-ba0d-000093efbb61.png)
-
-*Depois iremos bater no endpoint (/api/criarprojeto)*
-
-![image](https://user-images.githubusercontent.com/124386955/226710432-c6b8f363-de49-4194-9c56-c85f6b5f02f7.png)
-
-
-## 1.11 SOLICITAC 
-
-*Nesta etapa devemos anexar os arquivos (/api/arquivos/salvararquivo) solicitados na EF, conforme os prints*
-
-![image](https://user-images.githubusercontent.com/124386955/226710580-aa1940bc-c01e-48d2-b6ff-95bf1a30b874.png)
-
-![image](https://user-images.githubusercontent.com/124386955/226710603-f50c2d88-fbb5-416c-97ae-47e3f7aa926c.png)
-
-![image](https://user-images.githubusercontent.com/124386955/226710624-864f0c07-83f7-453e-9ba7-5c32e8b8d704.png)
-
-![image](https://user-images.githubusercontent.com/124386955/226710656-5389e141-1c72-45d0-bb61-6d463c4de1a7.png)
-
-![image](https://user-images.githubusercontent.com/124386955/226710682-95e06e44-6a3c-42c5-a2fb-b01aba2e3f82.png)
-
-![image](https://user-images.githubusercontent.com/124386955/226710709-39b01be0-4ae7-4bd1-8bce-2901efbcd4da.png)
-
-![image](https://user-images.githubusercontent.com/124386955/226710741-b7ef645d-91e3-44b1-b78b-cc4a352a4120.png)
-
-![image](https://user-images.githubusercontent.com/124386955/226710766-ff5495d2-1148-4323-9d1a-12c6e5b6e343.png)
-
-*Após os anexos serem adicionados, devemos finalizar o projeto no endpoint (/api/finalizarprojeto?codigoProjeto={codigoProjeto})*
-
-![image](https://user-images.githubusercontent.com/124386955/226710857-1ea8dc5f-98e2-4bb8-8ecd-d4285276ae04.png)
-
 ### Clique para Expandir Lista JSON
 <details><summary>Expandir</summary>
 <p>
@@ -216,6 +181,43 @@
 
 </p>
 </details>
+
+## 1.10 Anexar Arquivos 
+
+*Nesse momento será apresentado a tela para confirmação do pedido que irá realizar posts nos endpoints: (/api/criarProjeto/validarprojeto)*
+
+![image](https://user-images.githubusercontent.com/124386955/226710361-92c8f193-2449-4b5f-ba0d-000093efbb61.png)
+
+*Depois iremos bater no endpoint (/api/criarprojeto)*
+
+![image](https://user-images.githubusercontent.com/124386955/226710432-c6b8f363-de49-4194-9c56-c85f6b5f02f7.png)
+
+
+## 1.11 SOLICITAC 
+
+*Nesta etapa devemos anexar os arquivos (/api/arquivos/salvararquivo) solicitados na EF, conforme os prints*
+
+![image](https://user-images.githubusercontent.com/124386955/226710580-aa1940bc-c01e-48d2-b6ff-95bf1a30b874.png)
+
+![image](https://user-images.githubusercontent.com/124386955/226710603-f50c2d88-fbb5-416c-97ae-47e3f7aa926c.png)
+
+![image](https://user-images.githubusercontent.com/124386955/226710624-864f0c07-83f7-453e-9ba7-5c32e8b8d704.png)
+
+![image](https://user-images.githubusercontent.com/124386955/226710656-5389e141-1c72-45d0-bb61-6d463c4de1a7.png)
+
+![image](https://user-images.githubusercontent.com/124386955/226710682-95e06e44-6a3c-42c5-a2fb-b01aba2e3f82.png)
+
+![image](https://user-images.githubusercontent.com/124386955/226710709-39b01be0-4ae7-4bd1-8bce-2901efbcd4da.png)
+
+![image](https://user-images.githubusercontent.com/124386955/226710741-b7ef645d-91e3-44b1-b78b-cc4a352a4120.png)
+
+![image](https://user-images.githubusercontent.com/124386955/226710766-ff5495d2-1148-4323-9d1a-12c6e5b6e343.png)
+
+*Após os anexos serem adicionados, devemos finalizar o projeto no endpoint (/api/finalizarprojeto?codigoProjeto={codigoProjeto})*
+
+![image](https://user-images.githubusercontent.com/124386955/226710857-1ea8dc5f-98e2-4bb8-8ecd-d4285276ae04.png)
+
+
 
 
 
